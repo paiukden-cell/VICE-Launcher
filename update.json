@@ -1,8 +1,8 @@
 {
-  "version": "2.0.3",
-  "sha256": "6CE60EEFEAFA7D1E1B059DBC6A722B6BDD95AF16066036673D278388127C4663",
-  "bytes": 9260544,
-  "en": "In-app updates with download progress, verification and automatic restart. Uniform optical glass and mobile navigation improvements.",
-  "uk": "Оновлення в лаунчері з прогресом, перевіркою та автоматичним перезапуском. Удосконалено оптичне скло та мобільну навігацію.",
-  "ru": "Обновление в лаунчере с прогрессом, проверкой и перезапуском. Улучшены оптическое стекло и мобильная навигация."
+  "version": "2.0.4",
+  "sha256": "DE5E90C2857191A1D1D509F034420A4C90AAEAC3535B0424A3EEF97FFF080E04",
+  "bytes": 9321472,
+  "en": "New GTA VI title, larger palm VI mark and local mod library with online catalog.",
+  "uk": "Новий логотип GTA VI, більший знак VI з пальмами, бібліотека модів та онлайн-каталог.",
+  "ru": "Новый логотип GTA VI, увеличенный VI с пальмами, библиотека модов и онлайн-каталог."
 }
