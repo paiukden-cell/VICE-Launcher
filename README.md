@@ -14,7 +14,7 @@ If VICE helps you, consider starring the repo to follow updates and sharing the 
 
 **Windows 2.1.0 (stable) · Linux / macOS 2.0.6 (preview)**
 
-[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Setup-v2.1.0.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-v2.1.0.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-Source-v2.1.0.zip) · [Official project website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
+[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.0/VICE-Setup-v2.1.0.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.0/VICE-Launcher-v2.1.0.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.0/VICE-Launcher-Source-v2.1.0.zip) · [Official project website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
 
 ## What's new in Windows 2.1.0
 
