@@ -4,21 +4,28 @@
 <p align="center"><strong>More control. A cleaner launch.</strong></p>
 <p align="center">An independent PC game launcher and hardware companion</p>
 <p align="center"><a href="https://sites.google.com/view/vicelauncher"><strong>Website &amp; PC Check</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/releases"><strong>Releases</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/issues"><strong>Support</strong></a></p>
-<p align="center"><img alt="Windows release 2.1.2" src="https://img.shields.io/badge/Windows-2.1.2-2ea44f?style=flat-square"> <img alt="Linux and macOS 2.0.6 preview" src="https://img.shields.io/badge/Linux%20%7C%20macOS-2.0.6%20preview-4b82c3?style=flat-square"> <img alt="English Ukrainian Russian" src="https://img.shields.io/badge/Languages-EN%20%7C%20UA%20%7C%20RU-556677?style=flat-square"></p>
+<p align="center"><img alt="Windows in-app update 2.1.6" src="https://img.shields.io/badge/Windows-2.1.6-2ea44f?style=flat-square"> <img alt="Linux and macOS 2.0.6 preview" src="https://img.shields.io/badge/Linux%20%7C%20macOS-2.0.6%20preview-4b82c3?style=flat-square"> <img alt="English Ukrainian Russian" src="https://img.shields.io/badge/Languages-EN%20%7C%20UA%20%7C%20RU-556677?style=flat-square"></p>
 
-![VICE Launcher 2.1.6 development preview with optical glass](VICE-2.1.6-Home-Guest.png)
+![VICE Launcher 2.1.6 with optical glass](VICE-2.1.6-Home-Guest.png)
 
-*Development preview; current stable download remains below.*
+*Windows 2.1.6 is available using the in-app Update button. The base installer remains below.*
 
 VICE lets you select your own installed game executable, check GPU/CPU/RAM, save graphics preferences, and manage local music and mod packages from a cinematic optical-glass interface. Built for PC gaming enthusiasts and GTA VI fans. **No game, emulator, or game soundtrack is included.** This project is not an official Rockstar Games product.
 
 If VICE helps you, consider starring the repo to follow updates and sharing the [project website](https://sites.google.com/view/vicelauncher) with people who might find it useful.
 
-**Windows 2.1.2 (stable) · Linux / macOS 2.0.6 (preview)**
+**Windows 2.1.6 (in-app update) · Windows 2.1.2 (base installer) · Linux / macOS 2.0.6 (preview)**
 
 [Windows installer](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.2/VICE-Setup-v2.1.2.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.2/VICE-Launcher-v2.1.2.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.2/VICE-Launcher-Source-v2.1.2.zip) · [Official project website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
 
-## What's new in Windows 2.1.2
+## What's new in Windows 2.1.6 (in-app update)
+
+- Google account linking through the browser; device sessions are protected with Windows DPAPI and revalidated against Firebase.
+- Real system telemetry and F10 performance panel. Member features include extra graphics preferences, measured frame rate with an available RTSS provider, and reversible game-process priority. No guaranteed FPS gain; game graphics settings still depend on the game.
+- Keyboard and mouse navigation improvements and a streamlined five-tab interface. Three interface languages remain available.
+- Use Update to install from the existing launcher. Roll back to 2.1.3 from Version → Roll back version. No new installer or tagged release is required.
+
+## Previous release: Windows 2.1.2
 
 - Original 2.1.0 appearance restored. Click or drag the music progress slider to seek local tracks.
 - Choose **Version → Roll back version** to return to the previous stable release (2.1.0), with settings and local playlists preserved.
@@ -62,7 +69,7 @@ The cross-platform preview uses a local browser-rendered interface, not the Wind
 
 ![VICE advanced graphics options](VICE-2.1.6-Member-Preferences-Guest.png)
 
-![VICE account settings (development preview)](VICE-2.1.6-Settings-Guest.png)
+![VICE account settings](VICE-2.1.6-Settings-Guest.png)
 
 </details>
 
