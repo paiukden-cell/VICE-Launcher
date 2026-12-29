@@ -1,0 +1,3 @@
+d70fb48bdbfc17293227cd9963d085841c34f38f4b707b52c69f2ca508c5bce3  VICE-Launcher-Source-v2.1.2.zip
+6c9581ef1045f5722cda2060cef6839dd5e4e9a091244476baffc9a0daa6d076  VICE-Launcher-v2.1.2.exe
+ebf4b027dd827bddb23d3851acac93a1023bf77748c9e9745796ff3a4cccf1fa  VICE-Setup-v2.1.2.exe
