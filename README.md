@@ -4,19 +4,27 @@
 <p align="center"><strong>More control. A cleaner launch.</strong></p>
 <p align="center">An independent PC game launcher and hardware companion built in Ukraine 🇺🇦</p>
 <p align="center"><a href="https://sites.google.com/view/vicelauncher"><strong>Website &amp; PC Check</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/releases"><strong>Releases</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/issues"><strong>Support</strong></a></p>
-<p align="center"><img alt="Windows release 2.1.0" src="https://img.shields.io/badge/Windows-2.1.0-2ea44f?style=flat-square"> <img alt="Linux and macOS 2.0.6 preview" src="https://img.shields.io/badge/Linux%20%7C%20macOS-2.0.6%20preview-4b82c3?style=flat-square"> <img alt="English Ukrainian Russian" src="https://img.shields.io/badge/Languages-EN%20%7C%20UA%20%7C%20RU-556677?style=flat-square"></p>
+<p align="center"><img alt="Windows release 2.1.1" src="https://img.shields.io/badge/Windows-2.1.1-2ea44f?style=flat-square"> <img alt="Linux and macOS 2.0.6 preview" src="https://img.shields.io/badge/Linux%20%7C%20macOS-2.0.6%20preview-4b82c3?style=flat-square"> <img alt="English Ukrainian Russian" src="https://img.shields.io/badge/Languages-EN%20%7C%20UA%20%7C%20RU-556677?style=flat-square"></p>
 
-![VICE Launcher 2.1.0 home screen with optical glass](VICE-Preview-2.1.0.png)
+![VICE Launcher 2.1.1 home screen with optical glass](VICE-Preview-2.1.1.png)
 
 VICE lets you select your own installed game executable, check GPU/CPU/RAM, save graphics preferences, and manage local music and mod packages from a cinematic optical-glass interface. Built for PC gaming enthusiasts and GTA VI fans. **No game, emulator, or game soundtrack is included.** This project is not an official Rockstar Games product.
 
 If VICE helps you, consider starring the repo to follow updates and sharing the [project website](https://sites.google.com/view/vicelauncher) with people who might find it useful.
 
-**Windows 2.1.0 (stable) · Linux / macOS 2.0.6 (preview)**
+**Windows 2.1.1 (stable) · Linux / macOS 2.0.6 (preview)**
 
-[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.0/VICE-Setup-v2.1.0.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.0/VICE-Launcher-v2.1.0.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.0/VICE-Launcher-Source-v2.1.0.zip) · [Official project website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
+[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.1/VICE-Setup-v2.1.1.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.1/VICE-Launcher-v2.1.1.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/releases/download/v2.1.1/VICE-Launcher-Source-v2.1.1.zip) · [Official project website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
 
-## What's new in Windows 2.1.0
+## What's new in Windows 2.1.1
+
+- Optical edge refraction across all six pages, buttons and dialogs.
+- Glass music player with real seeking, elapsed and total time, previous/next track and synchronized controls.
+- Tested with a local silent WAV; no game or soundtrack is bundled. Existing settings and playlists are preserved.
+
+![Music player test with a silent local audio fixture](VICE-Music-2.1.1.png)
+
+## Previous release: Windows 2.1.0
 
 - More than 20 graphics and performance preferences, including DLSS, FSR, XeSS, ray tracing and frame generation where compatible. These are advisory/local profile settings, not a renderer injection or an FPS guarantee.
 - Hardware-aware availability checks; unsupported features disabled. The application was tested on a GTX 1060.
@@ -24,11 +32,11 @@ If VICE helps you, consider starring the repo to follow updates and sharing the 
 - Profile persistence, export, and EN/UA/RU interface.
 - PC Check on the website now suggests GPU variants and VRAM; Support includes a local multilingual FAQ assistant.
 
-[Release notes](RELEASE-NOTES-2.1.0.md) · [Windows checksums](VICE-Launcher-v2.1.0-SHA256SUMS.txt)
+[Release notes](RELEASE-NOTES-2.1.1.md) · [Windows checksums](VICE-Launcher-v2.1.1-SHA256SUMS.txt)
 
 ## Quick start
 
-1. Download the Windows 2.1.0 installer or portable EXE above; confirm the [SHA-256 checksums](VICE-Launcher-v2.1.0-SHA256SUMS.txt).
+1. Download the Windows 2.1.1 installer or portable EXE above; confirm the [SHA-256 checksums](VICE-Launcher-v2.1.1-SHA256SUMS.txt).
 2. Open VICE and choose an installed game executable, or use **Find Installed Game**. Never download untrusted game files.
 3. Check your hardware under System, choose a recommended graphics profile and export preferences. Apply compatible settings inside the game itself.
 4. Use the in-app Update button for supported Windows launcher releases.
