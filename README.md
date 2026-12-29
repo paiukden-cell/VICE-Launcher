@@ -1,6 +1,6 @@
-# VICE Launcher 2.0 — Optical Glass
+# VICE Launcher 2.0.1 — Optical Glass
 
-[Download the latest release](https://github.com/paiukden-cell/VICE-Launcher/releases) · [Report an issue](https://github.com/paiukden-cell/VICE-Launcher/issues/new) · [All versions](https://github.com/paiukden-cell/VICE-Launcher/releases)
+[Download 2.0.1 EXE](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-v2.0.1.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-Source-v2.0.1.zip) · [Report an issue](https://github.com/paiukden-cell/VICE-Launcher/issues/new) · [All versions](https://github.com/paiukden-cell/VICE-Launcher/releases)
 
 **VICE Launcher** is an independent Windows launcher and configuration companion with a cinematic Leonida Keys theme. It is a fan project, not an official Rockstar Games product. The game and third-party runtimes are not included.
 
@@ -17,7 +17,7 @@
 
 ## Installation
 
-1. Download **VICE-Launcher-v2.0.0.exe** from Releases.
+1. Download **VICE-Launcher-v2.0.1.exe** from Releases.
 2. Run on Windows 10/11 x64 with .NET Framework 4.8. Choose an executable you already legitimately own, or an official remote-play client. No game data is bundled.
 3. Open Graphics and System to review compatibility, and Controls or Settings to choose Both, Keyboard + mouse, or Controller. Use the Subtitles tab for the independent caption beta.
 4. Use Settings to select the display language, theme and optical-glass effect.
@@ -28,6 +28,7 @@ VICE does not guarantee game compatibility, frame rate or access to any unsuppor
 
 ## Version history
 
+- **2.0.1 — Clear & adaptive glass:** transparent native panels, matched colors, smoother scene transitions, mobile-friendly site and Glisse Clear-only refraction.
 - **2.0.0 — Optical Glass (2026-12-29):** new Leonida Keys background, live optical edge sampling, glass panels, sixth tab, timed-caption beta and improved settings layout.
 - **1.1 — legacy:** initial two-language launcher and graphics/system/controller settings.
 - **Beta features:** the subtitle panel is experimental; automatic game-dialogue localization is not implemented. Future features and dates are not guaranteed.
