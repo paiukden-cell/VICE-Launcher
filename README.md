@@ -1,8 +1,18 @@
 # VICE Launcher — Windows, Linux & macOS
 
-**Windows 2.0.5 (stable) · Linux / macOS 2.0.6 (preview)**
+**Windows 2.1.0 (stable) · Linux / macOS 2.0.6 (preview)**
 
-[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Setup-v2.0.5.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-v2.0.5.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-Source-v2.0.5.zip) · [Website](https://paiukden-cell.github.io/VICE-Launcher/) · [Google Sites mirror](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
+[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Setup-v2.1.0.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-v2.1.0.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-Source-v2.1.0.zip) · [Official project website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
+
+## What's new in Windows 2.1.0
+
+- More than 20 graphics and performance preferences, including DLSS, FSR, XeSS, ray tracing and frame generation where compatible. These are advisory/local profile settings, not a renderer injection or an FPS guarantee.
+- Hardware-aware availability checks; unsupported features disabled. The application was tested on a GTX 1060.
+- Local game finder searches selected/common game install locations for `GameScarlett.exe` or `GamesScarlett.exe`; manually select an installed executable if not found.
+- Profile persistence, export, and EN/UA/RU interface.
+- PC Check on the website now suggests GPU variants and VRAM; Support includes a local multilingual FAQ assistant.
+
+[Release notes](RELEASE-NOTES-2.1.0.md) · [Windows checksums](VICE-Launcher-v2.1.0-SHA256SUMS.txt)
 
 ## Cross-platform preview downloads
 
@@ -18,13 +28,13 @@
 
 The cross-platform preview uses a local browser-rendered interface, not the Windows WPF binary. It launches explicitly selected local games and handles local music and settings; it does not install or emulate GTA VI, include its music, or guarantee Windows-only features. Linux x64 was tested; ARM64 and macOS runtime require further testing.
 
-![VICE Launcher preview](VICE-Preview-2.0.5.png)
+![VICE Launcher preview](VICE-Preview-2.1.0.png)
 
 ![Subtitles beta](VICE-Subtitles-2.0.4.png)
 
 ## English
 
-VICE is an independent Windows launcher and hardware companion for legally installed Windows game executables. It includes original adaptive optical glass, six pages, English and Ukrainian interface languages, GPU/CPU/RAM diagnostics, advisory graphics profiles, gamepad and keyboard/mouse navigation, and experimental external Ukrainian subtitles.
+VICE is an independent Windows launcher and hardware companion for legally installed Windows game executables. It includes original adaptive optical glass, six pages, English, Ukrainian and Russian interface languages, GPU/CPU/RAM diagnostics, advisory graphics profiles, gamepad and keyboard/mouse navigation, and experimental external Ukrainian subtitles.
 
 **Updates:** Use Version / Update / What's new on the Home page. VICE checks its hosted release manifest; if a newer version is available, confirm download and restart. The update verifies SHA-256 and launcher version before replacing the executable. The installer's first launch remains manual.
 
@@ -42,13 +52,17 @@ No game files, automatic translation or FPS guarantees. Rockstar has not publish
 
 ## Українська
 
-VICE — незалежний лаунчер Windows для легально встановлених ігор. Оптичне скло із заломленням, шість вкладок, англійська та українська мови, діагностика ПК, рекомендації графіки і бета імпорту українських субтитрів.
+**2.1.0:** понад 20 параметрів графіки, перевірка сумісності DLSS/FSR/XeSS та RT, пошук локального EXE, експорт профілів і автодоповнення GPU на сайті. Реальна підтримка залежить від гри й обладнання.
+
+VICE — незалежний лаунчер Windows для легально встановлених ігор. Оптичне скло із заломленням, шість вкладок, англійська, українська та російська мови, діагностика ПК, рекомендації графіки і бета імпорту українських субтитрів.
 
 Інсталятор завантажує VICE, перевіряє SHA-256 та створює ярлик на робочому столі. Потрібна Windows 10/11 x64 і .NET Framework 4.8. Окремі попередні збірки Linux та macOS доступні вище: локальний застосунок з браузерним інтерфейсом. Гра не входить до комплекту; вибери EXE встановленої гри. Графічні рекомендації застосовуються в самій грі. Офіційних вимог GTA VI для ПК поки немає.
 
 ## Русский
 
-VICE — независимый лаунчер Windows для легально установленных игр. Оптическое стекло с преломлением, шесть вкладок, английский и украинский интерфейс, диагностика, рекомендации графики и бета импорта украинских субтитров.
+**2.1.0:** более 20 графических настроек, проверка совместимости DLSS/FSR/XeSS и RT, поиск локального EXE, экспорт профилей и автоподбор GPU на сайте. Реальная поддержка зависит от игры и оборудования.
+
+VICE — независимый лаунчер Windows для легально установленных игр. Оптическое стекло с преломлением, шесть вкладок, английский, украинский и русский интерфейс, диагностика, рекомендации графики и бета импорта украинских субтитров.
 
 Установщик загружает VICE, проверяет SHA-256 и создаёт ярлык на рабочем столе. Windows 10/11 x64, .NET Framework 4.8. Отдельные предварительные сборки Linux и macOS доступны выше: локальное приложение с браузерным интерфейсом. Игра не входит в комплект; выбери EXE установленной игры. Настройки графики применяются в самой игре. Официальных требований GTA VI для ПК пока нет.
 
