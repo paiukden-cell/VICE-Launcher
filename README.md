@@ -2,7 +2,7 @@
 
 <h1 align="center">VICE Launcher</h1>
 <p align="center"><strong>More control. A cleaner launch.</strong></p>
-<p align="center">An independent PC game launcher and hardware companion built in Ukraine 🇺🇦</p>
+<p align="center">An independent PC game launcher and hardware companion</p>
 <p align="center"><a href="https://sites.google.com/view/vicelauncher"><strong>Website &amp; PC Check</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/releases"><strong>Releases</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/issues"><strong>Support</strong></a></p>
 <p align="center"><img alt="Windows release 2.1.2" src="https://img.shields.io/badge/Windows-2.1.2-2ea44f?style=flat-square"> <img alt="Linux and macOS 2.0.6 preview" src="https://img.shields.io/badge/Linux%20%7C%20macOS-2.0.6%20preview-4b82c3?style=flat-square"> <img alt="English Ukrainian Russian" src="https://img.shields.io/badge/Languages-EN%20%7C%20UA%20%7C%20RU-556677?style=flat-square"></p>
 
