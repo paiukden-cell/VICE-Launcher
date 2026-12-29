@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex">
+<meta name="description" content="VICE Launcher community chat. Public reading, Google verified sign-in for messages.">
+<title>VICE Launcher — Community</title><link rel="icon" href="./favicon.png">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;min-height:100vh;color:#edfaff;background:linear-gradient(135deg,#061224e8,#0b3045d9),url('./Leonida-Keys.png') center/cover fixed;font:16px/1.5 "Segoe UI",Arial,sans-serif}main{max-width:1180px;margin:0 auto;padding:35px clamp(13px,4vw,34px) 20px}header{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:20px;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.1em;color:#eafaff;font-size:17px}.brand img{width:44px;height:44px;border-radius:14px}.language{font:inherit;color:#e8faff;background:#153549;border:1px solid #aadef757;border-radius:12px;padding:8px 11px;max-width:100%}.footer{font-size:13px;color:#c6dce9;line-height:1.6;margin:18px 0;display:flex;align-items:center;gap:12px;flex-wrap:wrap}a{color:#a7e5ff}.footer a{text-decoration:underline}a:focus-visible,select:focus-visible{outline:2px solid #a8eaff;outline-offset:3px}.loading{border:1px solid #b2e2fc50;background:#102d43bb;padding:22px;border-radius:22px;color:#d5f0ff}#community-host{min-width:0}
+@media(max-width:700px){main{padding-top:21px}header{margin-bottom:14px}.brand{font-size:14px}.brand img{width:36px;height:36px}.footer{font-size:12px}}
+</style></head>
+<body><main>
+<header><a class="brand" href="https://sites.google.com/view/vicelauncher"><img src="./favicon.png" alt="">VICE LAUNCHER</a><label><select class="language" id="language" aria-label="Language"><option value="en">EN</option><option value="uk">UA</option><option value="ru">RU</option></select></label></header>
+<div id="community-host"><p class="loading" id="loading" role="status">Connecting to community…</p></div>
+<noscript><p class="loading">JavaScript is required for the realtime community.</p></noscript>
+<footer class="footer"><a id="home" href="https://sites.google.com/view/vicelauncher">Back to VICE</a><a id="privacy" href="./privacy.html">Privacy policy</a><span id="note">Firebase provides authentication. VICE does not receive your Google password.</span></footer>
+</main>
+<script type="module">
+const langs=['en','uk','ru'];const selector=document.getElementById('language'),host=document.getElementById('community-host');
+const raw=new URLSearchParams(location.search).get('lang');let locale=langs.includes(raw)?raw:'en',cleanup=null;
+selector.value=locale;document.documentElement.lang=locale;
+const fallback={en:'Could not load the community. Reload this page and check your connection.',uk:'Не вдалося завантажити спільноту. Онови сторінку та перевір з’єднання.',ru:'Не удалось загрузить сообщество. Обнови страницу и проверь соединение.'};
+try{
+ const {mountVICECommunity,VICE_COMMUNITY_COPY}=await import('./community.js');
+ function show(){if(cleanup)cleanup();host.replaceChildren();document.documentElement.lang=locale;const c=VICE_COMMUNITY_COPY[locale];selector.setAttribute('aria-label',c.language);document.getElementById('home').textContent=c.back;document.getElementById('privacy').textContent=c.privacy;document.getElementById('privacy').href='./privacy.html?lang='+encodeURIComponent(locale);document.getElementById('note').textContent=c.terms;cleanup=mountVICECommunity(host,locale);}
+ show();selector.addEventListener('change',()=>{locale=langs.includes(selector.value)?selector.value:'en';history.replaceState(null,'',location.pathname+'?lang='+locale);show()});
+}catch{document.getElementById('loading').textContent=fallback[locale];selector.addEventListener('change',()=>{locale=langs.includes(selector.value)?selector.value:'en';document.getElementById('loading').textContent=fallback[locale]});}
+</script></body></html>
