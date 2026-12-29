@@ -1,0 +1,5 @@
+a1e55be2e870c507aeeb00981cd3740187a80f4ef41a5013ba2e52ec60862a97  VICE-Launcher-v2.0.6-Linux-x86_64.tar.gz
+6b347ce80adc46b09d220f2d894613cddcd45a00c566dcde7f34a8ca6911b527  VICE-Launcher-v2.0.6-Linux-ARM64.tar.gz
+e35fef212a7d895f8d12b710a0bf6aa15e1cef4cb754d561768c25c9721e0341  VICE-Launcher-v2.0.6-macOS-Intel.zip
+8ee7b74bf3fbf0a159e94dbd30cbf5a89c3de18a52f65098a78376f05608cb17  VICE-Launcher-v2.0.6-macOS-AppleSilicon.zip
+6bfbc12d52cbc957e33f0d0bea392ebbaa711802a9f053af8e3a2056f801a379  VICE-Launcher-v2.0.6-CrossPlatform-Source.zip

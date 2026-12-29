@@ -1,0 +1,53 @@
+{
+  "version": "2.0.6",
+  "channel": "cross-platform-preview",
+  "description": "Independent native companion, browser-rendered local interface. Only games already installed natively; no games, emulators or music included. Windows edition remains separate.",
+  "security": "127.0.0.1 on ephemeral port, random token, Host and Origin checks, explicit executable path. No remote metadata is executed.",
+  "artifacts": [
+    {
+      "path": "VICE-Launcher-v2.0.6-Linux-x86_64.tar.gz",
+      "bytes": 3081980,
+      "sha256": "a1e55be2e870c507aeeb00981cd3740187a80f4ef41a5013ba2e52ec60862a97",
+      "platform": "linux",
+      "arch": "x86_64",
+      "requirements": "64-bit Linux desktop with a modern browser; native file chooser optional (Zenity/KDialog).",
+      "tested": "Linux x86-64 launch, loopback security, local music, settings, mod import and responsive UI tested."
+    },
+    {
+      "path": "VICE-Launcher-v2.0.6-Linux-ARM64.tar.gz",
+      "bytes": 2791739,
+      "sha256": "6b347ce80adc46b09d220f2d894613cddcd45a00c566dcde7f34a8ca6911b527",
+      "platform": "linux",
+      "arch": "aarch64",
+      "requirements": "ARM64 Linux desktop with a modern browser; native file chooser optional.",
+      "tested": "Cross-compiled static ARM64 ELF and verified archive; not tested on ARM hardware."
+    },
+    {
+      "path": "VICE-Launcher-v2.0.6-macOS-Intel.zip",
+      "bytes": 3193710,
+      "sha256": "e35fef212a7d895f8d12b710a0bf6aa15e1cef4cb754d561768c25c9721e0341",
+      "platform": "macos",
+      "arch": "x86_64",
+      "requirements": "macOS 13 or newer, Intel processor, modern default browser. Not Apple-notarized.",
+      "tested": "Cross-compiled Mach-O x86-64 and verified the app bundle/archive; macOS runtime not tested."
+    },
+    {
+      "path": "VICE-Launcher-v2.0.6-macOS-AppleSilicon.zip",
+      "bytes": 2957737,
+      "sha256": "8ee7b74bf3fbf0a159e94dbd30cbf5a89c3de18a52f65098a78376f05608cb17",
+      "platform": "macos",
+      "arch": "arm64",
+      "requirements": "macOS 13 or newer, Apple Silicon, modern default browser. Not Apple-notarized.",
+      "tested": "Cross-compiled Mach-O ARM64 and verified the app bundle/archive; macOS runtime not tested."
+    },
+    {
+      "path": "VICE-Launcher-v2.0.6-CrossPlatform-Source.zip",
+      "bytes": 307549,
+      "sha256": "6bfbc12d52cbc957e33f0d0bea392ebbaa711802a9f053af8e3a2056f801a379",
+      "platform": "source",
+      "arch": "any",
+      "requirements": "Go build toolchain (built using Go 1.27.5).",
+      "tested": "Contains clean source, README, packaging scripts and synthetic tests."
+    }
+  ]
+}
