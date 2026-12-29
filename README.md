@@ -6,7 +6,9 @@
 <p align="center"><a href="https://sites.google.com/view/vicelauncher"><strong>Website &amp; PC Check</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/releases"><strong>Releases</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/issues"><strong>Support</strong></a></p>
 <p align="center"><img alt="Windows release 2.1.2" src="https://img.shields.io/badge/Windows-2.1.2-2ea44f?style=flat-square"> <img alt="Linux and macOS 2.0.6 preview" src="https://img.shields.io/badge/Linux%20%7C%20macOS-2.0.6%20preview-4b82c3?style=flat-square"> <img alt="English Ukrainian Russian" src="https://img.shields.io/badge/Languages-EN%20%7C%20UA%20%7C%20RU-556677?style=flat-square"></p>
 
-![VICE Launcher 2.1.2 home screen with optical glass](VICE-Preview-2.1.2.png)
+![VICE Launcher 2.1.6 development preview with optical glass](VICE-2.1.6-Home-Guest.png)
+
+*Development preview; current stable download remains below.*
 
 VICE lets you select your own installed game executable, check GPU/CPU/RAM, save graphics preferences, and manage local music and mod packages from a cinematic optical-glass interface. Built for PC gaming enthusiasts and GTA VI fans. **No game, emulator, or game soundtrack is included.** This project is not an official Rockstar Games product.
 
@@ -56,9 +58,11 @@ The cross-platform preview uses a local browser-rendered interface, not the Wind
 <details>
 <summary>Advanced graphics settings (screenshots)</summary>
 
-![VICE graphics settings](VICE-Graphics-2.1.0.png)
+![VICE graphics settings](VICE-2.1.6-Graphics-Guest.png)
 
-![VICE advanced graphics options](VICE-Graphics-Advanced-2.1.0.png)
+![VICE advanced graphics options](VICE-2.1.6-Member-Preferences-Guest.png)
+
+![VICE account settings (development preview)](VICE-2.1.6-Settings-Guest.png)
 
 </details>
 
