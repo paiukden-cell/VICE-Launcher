@@ -1,8 +1,8 @@
-# VICE Launcher 2.0.4 — Optical Glass
+# VICE Launcher 2.0.5 — Optical Glass
 
-[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Setup-v2.0.4.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-v2.0.4.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-Source-v2.0.4.zip) · [Website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
+[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Setup-v2.0.5.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-v2.0.5.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-Source-v2.0.5.zip) · [Website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
 
-![VICE Launcher preview](VICE-Preview-2.0.4.png)
+![VICE Launcher preview](VICE-Preview-2.0.5.png)
 
 ![Subtitles beta](VICE-Subtitles-2.0.4.png)
 
@@ -10,7 +10,11 @@
 
 VICE is an independent Windows launcher and hardware companion for legally installed Windows game executables. It includes original adaptive optical glass, six pages, English and Ukrainian interface languages, GPU/CPU/RAM diagnostics, advisory graphics profiles, gamepad and keyboard/mouse navigation, and experimental external Ukrainian subtitles.
 
-**Updates:** Use Version / Update / What's new on the Home page. VICE checks its hosted release manifest; if a newer version is available, confirm download and restart. The update verifies SHA-256 and launcher version before replacing the executable. The installer's first launch remains manual.\n\n**Mods:** Import locally obtained `.zip`, `.7z`, `.rar`, `.pak`, `.rpf` and `.asi` packages into a separate library. The online catalog is loaded from [mods.json](mods.json), and currently lists reputable sources rather than claiming GTA VI PC mod compatibility. No package is extracted or installed into game files automatically.
+**Updates:** Use Version / Update / What's new on the Home page. VICE checks its hosted release manifest; if a newer version is available, confirm download and restart. The update verifies SHA-256 and launcher version before replacing the executable. The installer's first launch remains manual.\n\n**Widescreen:** The launcher adapts to the actual window aspect ratio, including maximized widescreen windows, without stretching the UI.
+
+**Music:** Use the compact GTA VI Music panel. Add your own legally obtained album files once; then play, pause and skip tracks inside VICE. The playlist and volume are saved locally. No soundtrack music is bundled or downloaded. The [official GTA VI music page](https://www.rockstargames.com/VI/music) identifies the albums.
+
+**Mods:** Import locally obtained `.zip`, `.7z`, `.rar`, `.pak`, `.rpf` and `.asi` packages into a separate library. The online catalog is loaded from [mods.json](mods.json), and currently lists reputable sources rather than claiming GTA VI PC mod compatibility. No package is extracted or installed into game files automatically.
 
 **Install:** Run the setup executable. It downloads the versioned VICE binary, checks its SHA-256, installs in your local application directory and optionally creates a desktop shortcut. Administrator access is not required. The portable EXE is also available.
 
