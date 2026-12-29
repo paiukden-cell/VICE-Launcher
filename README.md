@@ -62,11 +62,10 @@ The cross-platform preview uses a local browser-rendered interface, not the Wind
 
 </details>
 
-![Subtitles beta](VICE-Subtitles-2.0.4.png)
 
 ## English
 
-VICE is an independent Windows launcher and hardware companion for legally installed Windows game executables. It includes original adaptive optical glass, six pages, English, Ukrainian and Russian interface languages, GPU/CPU/RAM diagnostics, advisory graphics profiles, gamepad and keyboard/mouse navigation, and experimental external Ukrainian subtitles.
+VICE is an independent Windows launcher and hardware companion for legally installed Windows game executables. It includes original adaptive optical glass, six pages, English, Ukrainian and Russian interface languages, GPU/CPU/RAM diagnostics, advisory graphics profiles, gamepad and keyboard/mouse navigation.
 
 **Updates:** Use Version / Update / What's new on the Home page. VICE checks its hosted release manifest; if a newer version is available, confirm download and restart. The update verifies SHA-256 and launcher version before replacing the executable. The installer's first launch remains manual.
 
@@ -78,7 +77,7 @@ VICE is an independent Windows launcher and hardware companion for legally insta
 
 **Install:** Run the setup executable. It downloads the versioned VICE binary, checks its SHA-256, installs in your local application directory and optionally creates a desktop shortcut. Administrator access is not required. The portable EXE is also available.
 
-**Requirements:** Windows 10 or 11 x64 and .NET Framework 4.8. Separate Linux and macOS preview packages are available above; the Windows edition requires Windows. Select an installed Windows game EXE. Graphics profiles do not change game files; configure graphics and gameplay input in the game. The subtitle beta imports the user's own SRT/VTT, with manual timing and a separate caption window.
+**Requirements:** Windows 10 or 11 x64 and .NET Framework 4.8. Separate Linux and macOS preview packages are available above; the Windows edition requires Windows. Select an installed Windows game EXE. Graphics profiles do not change game files; configure graphics and gameplay input in the game. 
 
 No game files, automatic translation or FPS guarantees. Rockstar has not published official GTA VI PC requirements; the website PC check is a launcher compatibility and hardware review tool, not a GTA VI benchmark.
 
@@ -86,7 +85,7 @@ No game files, automatic translation or FPS guarantees. Rockstar has not publish
 
 **2.1.0:** понад 20 параметрів графіки, перевірка сумісності DLSS/FSR/XeSS та RT, пошук локального EXE, експорт профілів і автодоповнення GPU на сайті. Реальна підтримка залежить від гри й обладнання.
 
-VICE — незалежний лаунчер Windows для легально встановлених ігор. Оптичне скло із заломленням, шість вкладок, англійська, українська та російська мови, діагностика ПК, рекомендації графіки і бета імпорту українських субтитрів.
+VICE — незалежний лаунчер Windows для легально встановлених ігор. Оптичне скло із заломленням, шість вкладок, англійська, українська та російська мови, діагностика ПК, рекомендації графіки.
 
 Інсталятор завантажує VICE, перевіряє SHA-256 та створює ярлик на робочому столі. Потрібна Windows 10/11 x64 і .NET Framework 4.8. Окремі попередні збірки Linux та macOS доступні вище: локальний застосунок з браузерним інтерфейсом. Гра не входить до комплекту; вибери EXE встановленої гри. Графічні рекомендації застосовуються в самій грі. Офіційних вимог GTA VI для ПК поки немає.
 
@@ -94,7 +93,7 @@ VICE — незалежний лаунчер Windows для легально в�
 
 **2.1.0:** более 20 графических настроек, проверка совместимости DLSS/FSR/XeSS и RT, поиск локального EXE, экспорт профилей и автоподбор GPU на сайте. Реальная поддержка зависит от игры и оборудования.
 
-VICE — независимый лаунчер Windows для легально установленных игр. Оптическое стекло с преломлением, шесть вкладок, английский, украинский и русский интерфейс, диагностика, рекомендации графики и бета импорта украинских субтитров.
+VICE — независимый лаунчер Windows для легально установленных игр. Оптическое стекло с преломлением, шесть вкладок, английский, украинский и русский интерфейс, диагностика, рекомендации графики.
 
 Установщик загружает VICE, проверяет SHA-256 и создаёт ярлык на рабочем столе. Windows 10/11 x64, .NET Framework 4.8. Отдельные предварительные сборки Linux и macOS доступны выше: локальное приложение с браузерным интерфейсом. Игра не входит в комплект; выбери EXE установленной игры. Настройки графики применяются в самой игре. Официальных требований GTA VI для ПК пока нет.
 
