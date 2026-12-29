@@ -1,4 +1,16 @@
-# VICE Launcher — Windows, Linux & macOS
+<p align="center"><img src="favicon.png" width="84" alt="VICE Launcher logo"></p>
+
+<h1 align="center">VICE Launcher</h1>
+<p align="center"><strong>More control. A cleaner launch.</strong></p>
+<p align="center">An independent PC game launcher and hardware companion built in Ukraine 🇺🇦</p>
+<p align="center"><a href="https://sites.google.com/view/vicelauncher"><strong>Website &amp; PC Check</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/releases"><strong>Releases</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/issues"><strong>Support</strong></a></p>
+<p align="center"><img alt="Windows release 2.1.0" src="https://img.shields.io/badge/Windows-2.1.0-2ea44f?style=flat-square"> <img alt="Linux and macOS 2.0.6 preview" src="https://img.shields.io/badge/Linux%20%7C%20macOS-2.0.6%20preview-4b82c3?style=flat-square"> <img alt="English Ukrainian Russian" src="https://img.shields.io/badge/Languages-EN%20%7C%20UA%20%7C%20RU-556677?style=flat-square"></p>
+
+![VICE Launcher 2.1.0 home screen with optical glass](VICE-Preview-2.1.0.png)
+
+VICE lets you select your own installed game executable, check GPU/CPU/RAM, save graphics preferences, and manage local music and mod packages from a cinematic optical-glass interface. Built for PC gaming enthusiasts and GTA VI fans. **No game, emulator, or game soundtrack is included.** This project is not an official Rockstar Games product.
+
+If VICE helps you, consider starring the repo to follow updates and sharing the [project website](https://sites.google.com/view/vicelauncher) with people who might find it useful.
 
 **Windows 2.1.0 (stable) · Linux / macOS 2.0.6 (preview)**
 
@@ -14,6 +26,13 @@
 
 [Release notes](RELEASE-NOTES-2.1.0.md) · [Windows checksums](VICE-Launcher-v2.1.0-SHA256SUMS.txt)
 
+## Quick start
+
+1. Download the Windows 2.1.0 installer or portable EXE above; confirm the [SHA-256 checksums](VICE-Launcher-v2.1.0-SHA256SUMS.txt).
+2. Open VICE and choose an installed game executable, or use **Find Installed Game**. Never download untrusted game files.
+3. Check your hardware under System, choose a recommended graphics profile and export preferences. Apply compatible settings inside the game itself.
+4. Use the in-app Update button for supported Windows launcher releases.
+
 ## Cross-platform preview downloads
 
 | Platform | Download | Notes |
@@ -28,7 +47,14 @@
 
 The cross-platform preview uses a local browser-rendered interface, not the Windows WPF binary. It launches explicitly selected local games and handles local music and settings; it does not install or emulate GTA VI, include its music, or guarantee Windows-only features. Linux x64 was tested; ARM64 and macOS runtime require further testing.
 
-![VICE Launcher preview](VICE-Preview-2.1.0.png)
+<details>
+<summary>Advanced graphics settings (screenshots)</summary>
+
+![VICE graphics settings](VICE-Graphics-2.1.0.png)
+
+![VICE advanced graphics options](VICE-Graphics-Advanced-2.1.0.png)
+
+</details>
 
 ![Subtitles beta](VICE-Subtitles-2.0.4.png)
 
@@ -65,6 +91,10 @@ VICE — незалежний лаунчер Windows для легально в�
 VICE — независимый лаунчер Windows для легально установленных игр. Оптическое стекло с преломлением, шесть вкладок, английский, украинский и русский интерфейс, диагностика, рекомендации графики и бета импорта украинских субтитров.
 
 Установщик загружает VICE, проверяет SHA-256 и создаёт ярлык на рабочем столе. Windows 10/11 x64, .NET Framework 4.8. Отдельные предварительные сборки Linux и macOS доступны выше: локальное приложение с браузерным интерфейсом. Игра не входит в комплект; выбери EXE установленной игры. Настройки графики применяются в самой игре. Официальных требований GTA VI для ПК пока нет.
+
+## Feedback and contributions
+
+Report reproducible bugs or suggest improvements through [Issues](https://github.com/paiukden-cell/VICE-Launcher/issues/new/choose). Please include your VICE version and operating system; never upload game files, license keys, private paths or credentials. English, Ukrainian and Russian reports are welcome. Use the [website support assistant](https://sites.google.com/view/vicelauncher) for common questions.
 
 Independent fan project; not affiliated with Rockstar Games or Apple. Official location screenshots © Rockstar Games.
 
