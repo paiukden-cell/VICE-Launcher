@@ -125,3 +125,4 @@ function mountOptical(node){if(!node.isConnected)return;let host=node.querySelec
 window.viceRefreshGlass=()=>{if(opticalObserver)opticalObserver.disconnect();const head=document.querySelector("header");if(head)mountOptical(head);const nodes=document.querySelectorAll(".panel,.button:not(.primary)");if("IntersectionObserver" in window){opticalObserver=new IntersectionObserver(entries=>{for(const entry of entries){if(entry.isIntersecting){mountOptical(entry.target)}else{const host=entry.target.querySelector(":scope > .vice-glass-host");if(host&&panels.has(host))disposeGlass(host,panels.get(host))}}},{rootMargin:"150px 0px"});nodes.forEach(node=>opticalObserver.observe(node))}else{nodes.forEach(mountOptical)}document.documentElement.setAttribute("data-glisse-ready","");};
 render();
 </script><script type="module" src="./support-assistant.js"></script></body></html>
+<!-- VICE Community Hub deployment -->
