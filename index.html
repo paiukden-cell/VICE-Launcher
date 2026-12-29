@@ -139,7 +139,7 @@ function drain(current){if(frame)return;frame=requestAnimationFrame(()=>{frame=0
 function observePage(current){if(current!==generation)return;const page=document.querySelector("#content > .page");if(observedPage===page)return;observedPage=page;const nodes=page?.querySelectorAll(".panel,.button:not(.primary)")||[];if("IntersectionObserver" in window){opticalObserver=new IntersectionObserver(entries=>{if(current!==generation)return;for(const entry of entries){if(entry.isIntersecting)queued.add(entry.target);else queued.delete(entry.target)}if(queued.size)drain(current)},{rootMargin:"90px 0px"});nodes.forEach(n=>opticalObserver.observe(n))}else{nodes.forEach(n=>queued.add(n));drain(current)}}
 window.viceRefreshGlass=()=>{document.documentElement.setAttribute("data-glisse-ready","");const head=document.querySelector("header");if(head)mountOptical(head);const account=document.getElementById("account-icon");if(account)mountOptical(account);if(observedPage===document.querySelector("#content > .page"))return;clearTimeout(refreshTimer);const current=generation;refreshTimer=setTimeout(()=>observePage(current),16)};
 render();
-</script><script type="module" src="./support-assistant.js"></script></body></html>
+</script><script type="module" src="./support-assistant.js"></script><script type="module" src="./site-analytics.js"></script></body></html>
 <!-- VICE Community Hub deployment -->
 
 <!-- VICE Google account and native community -->
