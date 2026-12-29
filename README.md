@@ -1,14 +1,14 @@
-# VICE Launcher 2.0.2 — Optical Glass
+# VICE Launcher 2.0.3 — Optical Glass
 
-[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Setup-v2.0.2.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-v2.0.2.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-Source-v2.0.2.zip) · [Website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
+[Windows installer](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Setup-v2.0.3.exe) · [Portable EXE](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-v2.0.3.exe) · [Source ZIP](https://github.com/paiukden-cell/VICE-Launcher/raw/refs/heads/main/VICE-Launcher-Source-v2.0.3.zip) · [Website](https://sites.google.com/view/vicelauncher) · [Support](https://github.com/paiukden-cell/VICE-Launcher/issues)
 
-![VICE Launcher preview](VICE-Preview-2.0.2.png)
+![VICE Launcher preview](VICE-Preview-2.0.3.png)
 
 ## English
 
 VICE is an independent Windows launcher and hardware companion for legally installed Windows game executables. It includes original adaptive optical glass, six pages, English and Ukrainian interface languages, GPU/CPU/RAM diagnostics, advisory graphics profiles, gamepad and keyboard/mouse navigation, and experimental external Ukrainian subtitles.
 
-**Install:** Run the setup executable. It downloads the versioned VICE binary, checks its SHA-256, installs in your local application directory and optionally creates a desktop shortcut. Administrator access is not required. The portable EXE is also available.
+**Updates:** Use Version / Update / What's new on the Home page. VICE checks its hosted release manifest; if a newer version is available, confirm download and restart. The update verifies SHA-256 and launcher version before replacing the executable. The installer's first launch remains manual.\n\n**Install:** Run the setup executable. It downloads the versioned VICE binary, checks its SHA-256, installs in your local application directory and optionally creates a desktop shortcut. Administrator access is not required. The portable EXE is also available.
 
 **Requirements:** Windows 10 or 11 x64 and .NET Framework 4.8. Linux and macOS native builds are not currently available. Select an installed Windows game EXE. Graphics profiles do not change game files; configure graphics and gameplay input in the game. The subtitle beta imports the user's own SRT/VTT, with manual timing and a separate caption window.
 
