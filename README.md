@@ -2,13 +2,15 @@
 
 <h1 align="center">VICE Launcher</h1>
 <p align="center"><strong>More control. A cleaner launch.</strong></p>
-<p align="center">An independent PC game launcher and hardware companion</p>
+<p align="center">VICE Launcher by G2VST — an independent PC game launcher and hardware companion for Grand Theft Auto VI</p>
 <p align="center"><a href="https://sites.google.com/view/vicelauncher"><strong>Website &amp; PC Check</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/releases"><strong>Releases</strong></a> · <a href="https://github.com/paiukden-cell/VICE-Launcher/issues"><strong>Support</strong></a></p>
 <p align="center"><img alt="Windows in-app update 2.1.16" src="https://img.shields.io/badge/Windows-2.1.16-2ea44f?style=flat-square"> <img alt="Linux and macOS 2.0.6 preview" src="https://img.shields.io/badge/Linux%20%7C%20macOS-2.0.6%20preview-4b82c3?style=flat-square"> <img alt="English Ukrainian Russian" src="https://img.shields.io/badge/Languages-EN%20%7C%20UA%20%7C%20RU-556677?style=flat-square"></p>
 
 ![VICE Launcher 2.1.6 with optical glass](VICE-2.1.6-Home-Guest.png)
 
 *Windows 2.1.16 is available using the in-app Update button. The base installer remains 2.1.2.*
+
+This repository, <strong>paiukden-cell/VICE-Launcher</strong>, belongs to the VICE Launcher by G2VST project. Its project website is [sites.google.com/view/vicelauncher](https://sites.google.com/view/vicelauncher), with the [GitHub Pages edition](https://paiukden-cell.github.io/VICE-Launcher/).
 
 VICE lets you select your own installed game executable, check GPU/CPU/RAM, save graphics preferences, and manage local music and mod packages from a cinematic optical-glass interface. Built for PC gaming enthusiasts and GTA VI fans. **No game, emulator, or game soundtrack is included.** This project is not an official Rockstar Games product.
 
